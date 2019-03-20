@@ -1,0 +1,50 @@
+h1. Analyse des résultats
+
+h2. Vérifier les programmes en démarrage automatique
+
+* Analyser les programmes au démarrage de la machine avec le fichier @.\logs\Systeme\Autorun\SysInternals_autorunsc-l-m-v.txt@
+
+h2. Les services inhabituels
+
+* Recherchez les services inhabituels / inattendus installés et démarrés avec le fichier @.\logs\Systeme\Autorun\SysInternals_psservice.txt@ ou @.\logs\Systeme\Service_lances_1.txt@ ou @.\logs\Systeme\Service_lances_2.txt@ ou @.\logs\Systeme\Services.txt@
+* Analyser les services en écoute avec le fichier @.\logs\reseau\Services_en_ecoute.txt@
+
+h2. Processus et services inhabituels
+
+* Vérifiez tous les processus en cours pour les entrées inhabituelles / inconnues avec les fichier @.\logs\Systeme\Processus_1.txt@ et @.\logs\Systeme\Processus_2.txt@
+* Rechercher les traces d’exécution de programme suspect avec la récupération des fichier du Prefetch dans le dossier @.\logs\Systeme\Prefetch@
+
+h2. Tâches planifiées inhabituelles
+
+* Consultez la liste des tâches planifiées pour toute entrée inhabituelle avec le fichier @.\logs\Systeme\Taches_planifiees.txt@ ou @.\logs\Systeme\Taches_planifiees.csv@
+
+h2. Activité réseau inhabituelle
+
+* Recherchez des partages de fichiers et vérifiez qu'ils sont tous liés à une activité normale avec le fichier @.\logs\reseau\Ressources_partages.txt@
+* Regardez les sessions ouvertes sur la machine avec le fichier @.\logs\Systeme\Sessions_1.txt@
+* Consultez les lecteurs réseaux suspect avec le fichier @.\logs\reseau\Lecteurs_reseau.txt@
+* Recherchez toute connexion Netbios suspecte avec le fichier @.\logs\reseau\Table_de_sessions.txt@
+* Recherchez toute activité suspecte sur les ports du système avec le fichier suivant @.\logs\reseau\Connexions_reseau_1.txt@
+* Vérifiez le contenu du fichier hosts dans le fichier @.\logs\reseau\hosts.txt@
+
+h2. Comptes inhabituels
+
+* Recherchez des comptes inhabituels créés, en particulier dans les groupes à privilèges avec le fichier @.\logs\Systeme\Groupes_a_privileges.txt@
+
+h2. Entrées de journal inhabituelles
+
+* Observez les entrées de votre fichier journal pour rechercher des entrées inhabituelles dans les fichiers @.\logs\systeme\logs\security.evtx@ , @.\logs\systeme\logs\Application.evtx@ et @.\logs\systeme\logs\System.evtx@
+
+Si possible, utilisez *Observateur d'événements* ou un autre outil de ce type afin de rechercher :
+
+* Des événements affectant le pare-feu, l'antivirus, la protection de fichier ou tout nouveau service suspect.
+* Un nombre considérable de tentatives de connexion infructueuses ou de comptes verrouillés.
+
+h2. Vérification des logiciels malveillants
+
+* Dans le cas où une recherche Yara à était réalisée, analyser les résultats du fichier @.\logs\Yara\Result.txt@
+
+
+h2. Fichiers inhabituels
+
+* Recherchez des fichiers aux noms suspect dans les répertoires temporaires, avec une grande attention au profils utilisateurs avec les fichiers @.\logs\disques\Dir_disque_C.txt@ et @.\logs\disques\Tree_disque_C.txt@
