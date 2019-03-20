@@ -1,4 +1,4 @@
-# Wiki C0-FF-EE
+# C0-FF-EE
 
 Télécharger **C0-FF-EE** depuis GitHub : https://github.com/Crypt-0n/C0-FF-EE/archive/master.zip
 
